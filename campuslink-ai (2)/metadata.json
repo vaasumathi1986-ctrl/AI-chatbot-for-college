@@ -1,0 +1,9 @@
+{
+  "name": "CampusLink AI",
+  "description": "A modern, responsive full-stack college management dashboard with AI-powered bilingual assistant, bento grid layout, and real-time student/staff features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
